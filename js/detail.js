@@ -20,6 +20,10 @@
       .replace(/"/g, "&quot;");
   }
 
+  function formatInline(str) {
+    return escapeHtml(str).replace(/`([^`]+)`/g, "<code>$1</code>");
+  }
+
   function assetPath(relPath) {
     return `../../${relPath}`;
   }
@@ -67,7 +71,7 @@
     if (!items || items.length === 0) {
       return `<p>Not specified in the repository documentation.</p>`;
     }
-    return `<ul class="detail-list">${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
+    return `<ul class="detail-list">${items.map((item) => `<li>${formatInline(item)}</li>`).join("")}</ul>`;
   }
 
   function renderMetricsTable(rows) {
@@ -112,10 +116,10 @@
         </div>`
       : `
         <div class="notice-banner">
-          <strong>Live Deployment Available:</strong> ${escapeHtml(p.liveNote || "Open the deployed application in a new tab using the button above.")}
+          <strong>Live Deployment Available:</strong> ${formatInline(p.liveNote || "Open the deployed application in a new tab using the button above.")}
         </div>`
     : p.liveNote
-    ? `<div class="notice-banner"><strong>Deployment Status:</strong> ${escapeHtml(p.liveNote)}</div>`
+    ? `<div class="notice-banner"><strong>Deployment Status:</strong> ${formatInline(p.liveNote)}</div>`
     : "";
 
   const isPrototypeOrSim = /simulated|synthetic|research/i.test(p.dataBadge || "");
@@ -151,7 +155,7 @@
               }
             </div>
             <h1 class="detail-title">${escapeHtml(p.title)}</h1>
-            <p class="detail-short-desc">${escapeHtml(p.overview)}</p>
+            <p class="detail-short-desc">${formatInline(p.overview)}</p>
 
             <div class="detail-action-row">
               ${
@@ -181,7 +185,7 @@
           <!-- 2. Problem Statement -->
           <section class="detail-section">
             <h2><span class="sec-num">02</span> Problem Statement</h2>
-            ${(p.problemStatement || []).map((para) => `<p>${escapeHtml(para)}</p>`).join("")}
+            ${(p.problemStatement || []).map((para) => `<p>${formatInline(para)}</p>`).join("")}
           </section>
 
           <!-- 3. Project Objectives -->
@@ -221,7 +225,7 @@
                 <div class="kv-value">${escapeHtml(p.dataset?.authenticity || "Not specified in the repository documentation.")}</div>
               </div>
             </div>
-            <p style="margin-top:14px;"><strong>Structure &amp; Variables:</strong> ${escapeHtml(p.dataset?.structure || "Not specified in the repository documentation.")}</p>
+            <p style="margin-top:14px;"><strong>Structure &amp; Variables:</strong> ${formatInline(p.dataset?.structure || "Not specified in the repository documentation.")}</p>
           </section>
 
           <!-- 5. Data Cleaning and Preparation -->
@@ -253,11 +257,11 @@
           <!-- 9. Results and Key Findings -->
           <section class="detail-section">
             <h2><span class="sec-num">09</span> Results &amp; Key Findings</h2>
-            <p>${escapeHtml(p.results?.summary || "Not specified in the repository documentation.")}</p>
+            <p>${formatInline(p.results?.summary || "Not specified in the repository documentation.")}</p>
             ${renderMetricsTable(p.results?.metricsTable)}
             ${
               p.results?.interpretation
-                ? `<p style="margin-top:14px;"><strong>Interpretation:</strong> ${escapeHtml(p.results.interpretation)}</p>`
+                ? `<p style="margin-top:14px;"><strong>Interpretation:</strong> ${formatInline(p.results.interpretation)}</p>`
                 : ""
             }
           </section>

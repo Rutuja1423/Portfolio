@@ -41,6 +41,8 @@
 html {
   scroll-behavior: smooth;
   color-scheme: dark;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 body {
@@ -49,6 +51,7 @@ body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.65;
+  max-width: 100%;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
@@ -262,6 +265,7 @@ button, input, select {
 .pill-badge {
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 7px;
   padding: 6px 14px;
   border-radius: var(--radius-full);
@@ -271,6 +275,17 @@ button, input, select {
   background: rgba(56, 189, 248, 0.12);
   color: var(--accent-cyan);
   border: 1px solid rgba(56, 189, 248, 0.28);
+  max-width: 100%;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: rgba(30, 41, 59, 0.85);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.2);
 }
 
 .pill-dot {
@@ -293,6 +308,18 @@ button, input, select {
   grid-template-columns: 1.35fr 0.85fr;
   gap: 48px;
   align-items: center;
+}
+
+.hero-grid > *,
+.two-col-grid > *,
+.detail-hero-card > *,
+.detail-layout > *,
+.projects-grid > *,
+.controls-top-row > *,
+.skills-grid > *,
+.contact-grid > *,
+.hero-stats > * {
+  min-width: 0;
 }
 
 .hero-title {
@@ -1395,12 +1422,21 @@ button, input, select {
 }
 
 @media (max-width: 620px) {
+  .container {
+    padding: 0 16px;
+  }
   .projects-grid,
   .skills-grid,
   .kv-grid,
   .visual-gallery-grid,
   .prev-next-nav {
     grid-template-columns: 1fr;
+  }
+  .hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .btn {
+    white-space: normal;
   }
   .pn-card.next {
     text-align: left;
