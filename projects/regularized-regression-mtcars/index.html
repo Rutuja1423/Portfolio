@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regularized Regression Analysis (OLS, Ridge &amp; Lasso on mtcars) — Rutuja Shinde Portfolio</title>
+  <meta name="description" content="Compares OLS, 5-fold RidgeCV (Test R²=0.8181, MSE=7.27), and LassoCV (alpha=0.8918, eliminating 7/10 features) on mtcars fuel efficiency under multicollinearity." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/styles.css" />
+</head>
+<body data-project-slug="regularized-regression-mtcars">
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="../../index.html" aria-label="Rutuja Shinde Home">
+        <span class="brand-mark">RS</span>
+        <span>Rutuja Shinde</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="../../index.html#about">About</a>
+        <a href="../../index.html#experience">Experience</a>
+        <a href="../../index.html#skills">Skills</a>
+        <a href="../../index.html#projects" class="active">Projects <span class="nav-count">24</span></a>
+        <a href="../../index.html#education">Education</a>
+        <a href="../../index.html#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="../../Rutuja_Shinde_Data_Analyst.pdf" target="_blank" rel="noopener">Resume PDF</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/Rutuja1423" target="_blank" rel="noopener">GitHub</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="projectDetailRoot"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Rutuja Shinde · Data Analyst Portfolio</span>
+      <span><a href="../../index.html#projects" style="color:var(--accent-cyan);">← Back to All 24 Projects</a></span>
+    </div>
+  </footer>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Enlarged project visualization">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">×</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="../../data/projects.js"></script>
+  <script src="../../js/detail.js"></script>
+</body>
+</html>

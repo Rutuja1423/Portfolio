@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="55%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#1b1442"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#64748b" stroke-width="1">
+    <path d="M0 90 H800 M0 180 H800 M0 270 H800 M0 360 H800"/>
+    <path d="M160 0 V450 M320 0 V450 M480 0 V450 M640 0 V450"/>
+  </g>
+  <rect x="36" y="32" width="230" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="151" y="50" text-anchor="middle" fill="#38bdf8" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">LIVE WEB BLUEPRINT · SIMULATED</text>
+  <rect x="646" y="32" width="118" height="28" rx="14" fill="#064e3b" stroke="#10b981" stroke-opacity="0.6"/>
+  <circle cx="664" cy="46" r="4" fill="#34d399"/>
+  <text x="712" y="50" text-anchor="middle" fill="#a7f3d0" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700">GITHUB PAGES</text>
+  <text x="40" y="102" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="28" font-weight="800">VELOOP Rewards Analytics</text>
+  <text x="40" y="128" fill="#94a3b8" font-family="Inter,Segoe UI,sans-serif" font-size="14">Product Analytics, Data Readiness, QA Profiling &amp; Governance Blueprint</text>
+  <rect x="40" y="156" width="165" height="92" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#334155"/>
+  <text x="58" y="192" fill="#38bdf8" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="800">88</text>
+  <text x="58" y="216" fill="#e2e8f0" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Data Dictionary Fields</text>
+  <text x="58" y="234" fill="#64748b" font-family="Inter,Segoe UI,sans-serif" font-size="11">28 Confirmed · 60 Proposed</text>
+  <rect x="223" y="156" width="165" height="92" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#334155"/>
+  <text x="241" y="192" fill="#a78bfa" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="800">32</text>
+  <text x="241" y="216" fill="#e2e8f0" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Tracking Plan Events</text>
+  <text x="241" y="234" fill="#64748b" font-family="Inter,Segoe UI,sans-serif" font-size="11">object_action Standard</text>
+  <rect x="406" y="156" width="165" height="92" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#334155"/>
+  <text x="424" y="192" fill="#34d399" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="800">34</text>
+  <text x="424" y="216" fill="#e2e8f0" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Governed KPIs</text>
+  <text x="424" y="234" fill="#64748b" font-family="Inter,Segoe UI,sans-serif" font-size="11">7 Product Domains</text>
+  <rect x="589" y="156" width="171" height="92" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#334155"/>
+  <text x="607" y="192" fill="#f472b6" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="800">35.7K</text>
+  <text x="607" y="216" fill="#e2e8f0" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">Simulated Events</text>
+  <text x="607" y="234" fill="#64748b" font-family="Inter,Segoe UI,sans-serif" font-size="11">1,000 Users · 7,913 Sessions</text>
+  <rect x="40" y="274" width="720" height="84" rx="12" fill="#0f172a" fill-opacity="0.78" stroke="#334155"/>
+  <text x="60" y="302" fill="#94a3b8" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="700" letter-spacing="1">WORK PACKAGES A–S &amp; 6-LAYER DATA QUALITY CONTROLS</text>
+  <g font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">
+    <rect x="60" y="316" width="106" height="28" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="113" y="334" text-anchor="middle" fill="#e2e8f0">Application</text>
+    <rect x="176" y="316" width="106" height="28" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="229" y="334" text-anchor="middle" fill="#e2e8f0">Collection</text>
+    <rect x="292" y="316" width="106" height="28" rx="6" fill="#1e293b" stroke="#8b5cf6" stroke-opacity="0.4"/>
+    <text x="345" y="334" text-anchor="middle" fill="#e2e8f0">Raw Ingestion</text>
+    <rect x="408" y="316" width="106" height="28" rx="6" fill="#1e293b" stroke="#8b5cf6" stroke-opacity="0.4"/>
+    <text x="461" y="334" text-anchor="middle" fill="#e2e8f0">Transform</text>
+    <rect x="524" y="316" width="106" height="28" rx="6" fill="#1e293b" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="577" y="334" text-anchor="middle" fill="#e2e8f0">Analytics</text>
+    <rect x="640" y="316" width="100" height="28" rx="6" fill="#1e293b" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="690" y="334" text-anchor="middle" fill="#e2e8f0">Dashboard</text>
+  </g>
+  <rect x="40" y="384" width="720" height="34" rx="8" fill="#1e1b4b" fill-opacity="0.6" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="400" y="406" text-anchor="middle" fill="#c7d2fe" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="600">HTML · CSS · JavaScript · Excel Workbooks · Validation Evidence Report</text>
+</svg>
